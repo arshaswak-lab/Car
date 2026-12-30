@@ -1,11 +1,6 @@
 import { services } from "../data/services";
 
 export default function Home() {
-  const total = services.reduce(
-    (sum, service) => sum + service.price,
-    0
-  );
-
   return (
     <div>
       <section className="hero">
